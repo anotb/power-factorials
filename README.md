@@ -55,6 +55,8 @@ Allow repeated factors and ignore their order. Every factor must be at least 2! 
 
 The restriction avoids the infinite family obtained from n! = (n−1)! · n when n is a product of factorials. [Erdős recorded the conjecture on page 28 in 1976](https://users.renyi.hu/~p_erdos/1976-39.pdf#page=4).
 
+[Palomar](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000040&version=1) records eleven statements covering the complete exponent-one list, uniform finiteness across powers and the classification in the stated ranges. [Formal Conjectures PR #11038](https://github.com/google-deepmind/formal-conjectures/pull/11038) links the largest-solution theorem.
+
 ### What the classification checks
 
 The [solution](Solution.lean) proves the set equality `Erdos373.hickerson` and both directions of `Erdos373.mem_S_iff`. It also proves finiteness, the largest solution, and the two-factor classification using the [Formal Conjectures statements](https://github.com/google-deepmind/formal-conjectures/blob/eba4bb653e77d345ced35adab1a25d20ca460701/FormalConjectures/ErdosProblems/373.lean). These results have no mathematical hypotheses. The definition of `S` is in [Statements.lean](Hickerson/Statements.lean).
