@@ -4,7 +4,7 @@ Rahil Banthia · [Separated products](paper/separated.pdf) · [Paired products](
 
 The identity $10!=7!\,6!$ is one way to write a factorial as a product of smaller factorials. What happens if **both sides can have as many factors as we like**?
 
-Throughout, arguments are integers at least two. Repetitions are allowed. We prove two bounds in Lean, under different assumptions on how the two lists fit together.
+Throughout, arguments are integers at least two. Repetitions are allowed. We prove two bounds in Lean, under different assumptions on how the two lists fit together. The [Palomar record](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000121&version=1) covers both bounds and 16 related results.
 
 ## Every left argument exceeds every right argument by at least two
 
